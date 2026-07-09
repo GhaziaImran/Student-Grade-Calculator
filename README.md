@@ -25,7 +25,7 @@ It allows users to enter marks for multiple subjects, validates the input, calcu
 - Enter the number of subjects and their marks.
 - View the calculated percentage, grade, and GPA.
 
-**📋 Grading System
+** 📋 Grading System
 | Percentage | Grade | GPA  |
 | ---------- | ----- | ---- |
 | 90–100     | A+    | 4.00 |
